@@ -117,3 +117,53 @@ GreenPulse-Environmental-Data-Intelligence/
     └── processed/
         ├── air_quality_cleaned.csv
         └── water_quality_final.csv
+
+⚙️ Installation and Local Setup
+Follow these steps to run GreenPulse on your computer.
+Step 1: Clone the Repository
+git clone https://github.com/Sampreeta2006/GreenPulse-Environmental-Data-Intelligence.git
+
+
+Step 2: Navigate to the Project Folder
+cd GreenPulse-Environmental-Data-Intelligence
+
+
+Step 3: Create a Virtual Environment
+python -m venv venv
+
+
+Activate it on Windows:
+venv\Scripts\activate
+
+
+Step 4: Install Dependencies
+pip install -r requirements.txt
+
+
+Step 5: Run the Application
+streamlit run app.py
+
+
+The application will open in your browser at:
+http://localhost:8501
+
+
+
+☁️ Deployment
+GreenPulse is deployed using Streamlit Community Cloud.
+
+Live Application:
+
+https://greenpulse-environmental-data-intelligence-kuy6ryejozwyaxfkvvu.streamlit.app/
+
+The deployed demo reads the CSV datasets stored in the GitHub repository and creates a temporary SQLite database when the application starts. It does not require access to the original local MySQL server.
+
+🎯 Project Objective
+The main objective of GreenPulse is to provide a unified platform for exploring environmental datasets, understanding air pollution observations, analyzing historical groundwater chemical measurements, and identifying data-quality issues through interactive visualizations.
+
+👩‍💻 Author
+Sampreeta
+
+B.E. Computer Science and Engineering
+
+GitHub: @Sampreeta2006
