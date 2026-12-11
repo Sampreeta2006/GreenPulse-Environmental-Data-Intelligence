@@ -161,6 +161,7 @@ The deployed demo reads the CSV datasets stored in the GitHub repository and cre
 🎯 Project Objective
 The main objective of GreenPulse is to provide a unified platform for exploring environmental datasets, understanding air pollution observations, analyzing historical groundwater chemical measurements, and identifying data-quality issues through interactive visualizations.
 
+
 👩‍💻 Author
 Sampreeta
 
